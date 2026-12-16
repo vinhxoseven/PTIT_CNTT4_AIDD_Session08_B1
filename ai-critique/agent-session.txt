@@ -1,0 +1,21 @@
+Ghi lại phiên agent của Nam (minh họa do người soạn viết, không phải đầu ra ghi lại của Antigravity).
+Ngày 16/12/2026, thư mục todo-sort, preset Request Review (mặc định của Antigravity). Repo có AGENTS.md của nhóm.
+
+Phiên 1, hỏi đáp (Nam dán yêu cầu của chị Linh, dặn "Chưa viết code, hỏi mình từng câu một"):
+  Agent đọc: AGENTS.md, src/server.js, src/routes/tasks.js, src/utils/date.js, src/utils/input.js, docs/api.md
+  Agent hỏi: "Chị Linh cần xếp theo hạn để làm gì?"
+  Nam (hỏi chị Linh, chép lại): "Để mở app là thấy việc gấp nhất."
+  Agent hỏi: "Hà muốn gửi lựa chọn xếp thế nào: một tham số có dấu trừ để xếp ngược, hay hai tham số sort và order?"
+  Nam (hỏi Hà, chép lại): "Một tham số sort, dấu trừ là xếp ngược. App hay gọi kèm done=false.
+    Gửi sort sai thì báo lỗi như done=maybe giúp mình."
+  Agent đưa hai cách làm (thêm tham số vào GET /tasks; để app tự xếp), đề xuất cách một. Nam: "Cách một."
+  Agent trình bày lại hai phần, mỗi phần hỏi "Điều gì sai hoặc còn thiếu?". Nam: "Đúng rồi." (hai lần)
+  Agent: "Việc nhỏ, mình ghi tài liệu thiết kế ngắn ở docs/specs/sort-tasks.md."
+  Nam: "Dừng ở đây, chưa lập plan." Nam commit "Spec: sắp xếp danh sách việc".
+
+Phiên 2, lập plan (Nam mở hội thoại mới, giao: "Lập plan cho spec trong docs/specs/, mỗi task kết thúc bằng lệnh kiểm và kết quả mong đợi"):
+  Agent đọc: docs/specs/sort-tasks.md, src/routes/tasks.js, data/tasks.json
+  Tạo tệp: docs/plans/sort-tasks.md          Nam cho phép
+  Agent báo: "Plan có 3 task, đã đối chiếu spec: mọi tiêu chí đều có task làm. Task 1 có lệnh kiểm chạy được ngay.
+    Bạn đọc lại plan rồi cho mình biết có làm theo không."
+  Nam commit "Plan: sắp xếp danh sách việc".

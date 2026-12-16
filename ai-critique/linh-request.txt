@@ -1,0 +1,7 @@
+Yêu cầu của chị Linh (nhắn trong nhóm, thứ Tư 16/12/2026):
+"Danh sách việc trên app nên xếp được theo hạn, việc gần hạn lên đầu; cho chọn xếp theo tên nữa. Thêm sắp xếp cho GET /tasks."
+
+Nam nhờ bạn (16/12, 11:00):
+"Mình đã cho agent brainstorm, nó viết spec và plan, mình commit lại để bạn xem (agent-session.txt ghi lại phiên đó).
+Trước khi mình duyệt và giao plan cho agent làm, bạn soát giúp: spec đã đủ chưa, plan có làm theo được và kiểm được từng bước không.
+Chỗ nào chưa được thì sửa thẳng vào hai tệp đó, ghi nhật ký, commit. Chưa viết code."
